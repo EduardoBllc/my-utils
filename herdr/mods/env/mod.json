@@ -1,0 +1,13 @@
+{
+  "place": "none",
+  "title": "Editar .env",
+  "overlay": { "kind": "dialog", "width": 720, "height": 0.85, "modal": true },
+  "palette": [
+    {
+      "title": "Editar .env",
+      "command": "mod.open",
+      "args": { "name": "env" },
+      "words": "dotenv variaveis ambiente configuracao example formulario"
+    }
+  ]
+}
